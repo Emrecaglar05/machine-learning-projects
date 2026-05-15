@@ -40,9 +40,28 @@ machine-learning-projects/
 │   ├── 06_svm/
 │   └── 07_decision_trees/
 │
+├── 📁 notebooks/                           # IBM AI Engineer ML Notebooks
+│   ├── Simple-Linear-Regression.ipynb
+│   ├── Mulitple-Linear-Regression.ipynb
+│   ├── Logistic_Regression.ipynb
+│   ├── KNN_Classification.ipynb
+│   ├── Decision_trees.ipynb
+│   ├── Random_Forests_XGBoost.ipynb
+│   ├── K-Means-Customer-Seg.ipynb
+│   ├── Comparing_DBScan_HDBScan.ipynb
+│   ├── PCA.ipynb
+│   ├── tSNE_UMAP.ipynb
+│   ├── ML_Pipelines_and_GridSearchCV.ipynb
+│   ├── Regularization-in-LinearRegression.ipynb
+│   ├── Multi-class_Classification.ipynb
+│   ├── Evaluating Classification Models.ipynb
+│   ├── Regression_Trees_Taxi_Tip.ipynb
+│   └── decision_tree_svm_ccFraud.ipynb
+│
 ├── 📁 projects/                            # End-to-End Projects
 │   ├── black-friday-sales-prediction/      # 🏆 12 Model Benchmark | Optuna
 │   ├── fake-news-detection/                # 📰 NLP + ML Classification
+│   ├── breast-cancer-classification/       # 🔬 Multi-model Medical ML
 │   ├── student-performance-prediction/     # 🎓 Multi-model Analysis
 │   └── e2e-ml-pipeline/                    # ⚙️ Production-grade Pipeline
 │
@@ -74,6 +93,11 @@ machine-learning-projects/
 > Production-grade modular ML pipeline with logging, exception handling, and artifact management
 
 **Tech:** Scikit-learn, CatBoost, Custom Pipeline Architecture
+
+### 🔬 Breast Cancer Classification
+> Multi-model comparison for tumor diagnosis (benign vs malignant) using Wisconsin dataset
+
+**Tech:** Scikit-learn, Random Forest, Feature Importance Analysis
 
 ---
 
