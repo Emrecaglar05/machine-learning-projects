@@ -5,9 +5,9 @@
 ## Ekip
 | İsim | Rol |
 |---|---|
-| Emre Çağlar | Veri Ön İşleme & Feature Engineering |
+| Emre Çağlar |  Model Geliştirme & Değerlendirme |
 | Yağız Ayık | Keşifsel Veri Analizi (EDA) |
-| Mustafa Kocaman | Model Geliştirme & Değerlendirme |
+| Mustafa Kocaman |Veri Ön İşleme & Feature Engineering |
 
 ## Proje Tipi
 Classification — Seçenek 1
